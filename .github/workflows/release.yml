@@ -28,7 +28,7 @@ jobs:
         git fetch --depth=1 origin +refs/tags/*:refs/tags/*
       
     - name: Setup .NET
-      uses: actions/setup-dotnet@v5
+      uses: actions/setup-dotnet@v6
       with:
         dotnet-version: '9.0.x'
         
